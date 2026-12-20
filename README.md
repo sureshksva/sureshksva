@@ -11,6 +11,28 @@ This GitHub holds **sample implementations I rebuilt on a Personal Developer Ins
 
 ---
 
+## 🗂️ Experience by module
+
+| Module | Years | Highlights |
+|---|---|---|
+| **ITSM** | ![8+ years](https://img.shields.io/badge/8%2B_years-1f6feb?style=flat-square) | Incident, Problem, Change, Request, SLA, Major Incident, On-Call, Virtual Agent |
+| **Performance Analytics** | ![4+ years](https://img.shields.io/badge/4%2B_years-1f6feb?style=flat-square) | 150+ dashboards, indicators, breakdowns, scorecards |
+| **ITOM** | ![4 years](https://img.shields.io/badge/4_years-1f6feb?style=flat-square) | Discovery, Service Mapping, Event Management, CMDB, CSDM 4.0 |
+| **ITAM** | ![2 years](https://img.shields.io/badge/2_years-1f6feb?style=flat-square) | SAM Pro, HAM Pro, Contract Management, license reclamation |
+| **Data Engineering** | ![10+ years](https://img.shields.io/badge/10%2B_years-1f6feb?style=flat-square) | Oracle PL/SQL, Snowflake, Informatica, Python |
+
+## 🕒 Career timeline
+
+| Period | Role | ServiceNow focus |
+|---|---|---|
+| **Sep 2020 – Present** | Lead ServiceNow Architect | ITSM automation, CSDM 4.0 CMDB, Discovery & Event Management, SAM Pro / HAM Pro rollouts, Contract Management, PA dashboards, Virtual Agent |
+| **Jan 2018 – Aug 2020** | Senior ServiceNow Developer / Architect | ITSM process redesign, CAB automation, CMDB build-out, HAM, PA framework |
+| **2007 – 2017** | Data Engineer / ETL / PL/SQL Developer | Data warehousing, ETL, Oracle, Snowflake, OBIEE |
+
+> The repositories below were built in 2026 as sample versions of this work. Their commit dates are real.
+
+---
+
 ## 📈 Results from my client work
 
 | Area | Outcome |
