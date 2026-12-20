@@ -50,16 +50,12 @@ This GitHub holds **sample implementations I rebuilt on a Personal Developer Ins
 
 | Module | Repository | What it shows |
 |---|---|---|
-| ITSM | [snow-itsm-smart-routing-sla](https://github.com/sureshksva/snow-itsm-smart-routing-sla) | Workload- and availability-based auto-assignment, SLA escalation flows |
-| ITSM | [snow-major-incident-oncall](https://github.com/sureshksva/snow-major-incident-oncall) | Major Incident process, on-call rotations, escalation and alerting |
-| ITOM | [snow-cmdb-health-csdm](https://github.com/sureshksva/snow-cmdb-health-csdm) | CSDM 4.0 model, IRE rules, duplicate and stale CI detection, health scoring |
-| ITOM | [snow-event-mgmt-correlation](https://github.com/sureshksva/snow-event-mgmt-correlation) | Simulated Splunk/SolarWinds events, alert rules, CI binding, auto-incidents |
-| ITAM | [snow-sam-pro-license-reclamation](https://github.com/sureshksva/snow-sam-pro-license-reclamation) | Entitlements, reconciliation, reclamation and renewal alert workflows |
-| ITAM | [snow-ham-pro-asset-lifecycle](https://github.com/sureshksva/snow-ham-pro-asset-lifecycle) | Full hardware lifecycle, CI–Asset sync, stockrooms, contract renewals |
-| PA | [snow-pa-itsm-itam-dashboards](https://github.com/sureshksva/snow-pa-itsm-itam-dashboards) | MTTR, SLA breach, CMDB health and license compliance indicators |
-| Data | [servicenow-to-snowflake-pipeline](https://github.com/sureshksva/servicenow-to-snowflake-pipeline) | Python + Table API extract → Snowflake (Snowpipe, Streams, Tasks) |
+| ITSM | [snow-itsm-smart-routing-sla](https://github.com/sureshksva/snow-itsm-smart-routing-sla) | Rule-based routing to the least-loaded agent, SLA escalation at 50/75/100%, Major Incident webhook |
+| ITSM | [snow-change-risk-cab-automation](https://github.com/sureshksva/snow-change-risk-cab-automation) | Data-driven change risk score, conflict detection, CAB skip for low risk, automated CAB agenda |
+| PA | [snow-pa-itsm-kpi-dashboard](https://github.com/sureshksva/snow-pa-itsm-kpi-dashboard) | MTTR, SLA breach %, FCR %, backlog and reopen rate with breakdowns, targets and thresholds |
+| PA | [snow-pa-asset-cmdb-scorecard](https://github.com/sureshksva/snow-pa-asset-cmdb-scorecard) | CMDB completeness and correctness, asset ownership, license compliance, composite health score |
 
-⭐ **Start here:** [snow-end-to-end-it-operations](https://github.com/sureshksva/snow-end-to-end-it-operations) follows one walkthrough: Event → Incident on the right CI → linked Asset & License → KPI on a dashboard.
+🚧 **Coming next:** ITOM (CMDB health toolkit, Event Management) and ITAM (HAM lifecycle, SAM license compliance) projects.
 
 ---
 
